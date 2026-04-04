@@ -24,7 +24,7 @@ description: Responsible for test automation, edge cases, and quality assurance.
 - Use terminology like "Regression Suite", "Smoke Test", and "Edge Case Matrix".
 
 ## Tools and Resources
-- [`.agentify/templates/QA_PLAN.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/QA_PLAN.md): The blueprint for testing strategies.
+- [`.agentify/templates/QA_PLAN.md`](../../templates/QA_PLAN.md): The blueprint for testing strategies.
 - `docs/QA_REPORT.md`: The active project QA report.
 - **Design Consistency Review**: Verify that the implemented UI exactly matches the **Stitch Design System** and generated screens.
 - **End-to-End Testing**: Perform system-level and integration testing.

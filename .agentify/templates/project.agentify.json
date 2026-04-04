@@ -1,0 +1,7 @@
+{
+  "projectId": "GUID",
+  "name": "[PROJECT_NAME]",
+  "description": "[VISION]",
+  "frameworkVersion": "2.2",
+  "buildPath": "./"
+}

@@ -13,8 +13,16 @@ Unlike simple AI templates, **Agentify** doesn't just generate snippets of code.
 
 ---
 
+## 🛠️ Prerequisites
+Before starting, ensure you have your "Crew & Crew-Ship":
+1.  **The Engine (**[**Antigravity**](https://github.com/google-deepmind/antigravity)**)**: An AI agent with filesystem access to "drive" the framework.
+2.  **The Cockpit (**[**Cursor IDE**](https://cursor.com)**)**: The recommended environment for multi-agent governance and automated TDD.
+3.  **The Design Engine (**[**Google Stitch**](https://github.com/google/stitch)**)**: For high-fidelity UI/UX generation.
+
+---
+
 ## 👥 Meet Your AI Team
-Your project is governed by specialized agents, each with their own [**Skills**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/.agents/skills/):
+Your project is governed by specialized agents, each with their own [**Skills**](./.agents/skills/):
 - **🛡️ Lead Tech**: Guarding DRY/SOLID principles and reviewing architecture.
 - **💻 Fullstack Dev**: Writing TDD tests and implementing the logic.
 - **🧪 QA Tester**: Performing E2E and UI consistency reviews.
@@ -27,7 +35,7 @@ Your project is governed by specialized agents, each with their own [**Skills**]
 
 ### 1. The Bootstrap (Phase 0)
 1. **Create the Docs**: Create a folder named `docs/` in the root.
-2. **Launch Setup UI**: Open [**.agentify/setup.html**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/setup.html) in your browser.
+2. **Launch Setup UI**: Open [**.agentify/setup.html**](./setup.html) in your browser.
 3. **Command the Agent**: Define your vision, scale, and tech stack in the UI, then paste the generated **Architectural Order** into this chat.
 
 ### 2. The Feature Sprint (The Workflow)
@@ -35,7 +43,7 @@ To build a new feature, use the **Master Prompt**:
 > **"Agentify, I want to build [FEATURE NAME]. Use the 1-2-3 lifecycle to design, implement, and certify."**
 
 ### 3. The Dashboard (Monitoring)
-Track your project's health and feature progress in the real-time [**docs/PROGRESS.md**](file:///Users/par-lap-84/Projects/Antigravity-Template/docs/PROGRESS.md).
+Track your project's health and feature progress in the real-time [**docs/PROGRESS.md**](../docs/PROGRESS.md).
 
 ---
 
@@ -50,10 +58,10 @@ Agentify maintains an ultra-clean project root for your application:
 ---
 
 ## ⚖️ Governance & Principles
-All development is strictly bound by the [**Agentify Governance Laws**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md):
+All development is strictly bound by the [**Agentify Governance Laws**](./GOVERNANCE.md):
 - **DRY** (Don't Repeat Yourself)
 - **SOLID** (Clean Architecture)
 - **TDD** (Test-Driven Development)
 - **OWASP** (Security Compliance)
 
-**Ready to start? Open the [Setup UI](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/setup.html) and go live!** 🍹
+**Ready to start? Open the [Setup UI](./setup.html) and go live!** 🍹

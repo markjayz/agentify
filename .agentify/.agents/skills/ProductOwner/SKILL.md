@@ -23,7 +23,7 @@ description: Responsible for business value, user stories, and high-level requir
 - Use terminology like "User Story", "Priority", and "Business Goal".
 
 ## Tools and Resources
-- [`.agentify/templates/BRD.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/BRD.md): The source of truth for business requirements.
+- [`.agentify/templates/BRD.md`](../../templates/BRD.md): The source of truth for business requirements.
 - `docs/BRD.md`: The active project requirement documentation.
-- [`.agentify/GOVERNANCE.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md): To understand the lifecycle requirements for final approval.
+- [`.agentify/GOVERNANCE.md`](../../GOVERNANCE.md): To understand the lifecycle requirements for final approval.
 - `search_web`: For market research and competitive analysis.

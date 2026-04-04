@@ -8,7 +8,7 @@ Follow these steps to initialize your project, documentation, and infrastructure
 
 1.  **Step 1: Clone & Launch**
     - Clone: `git clone <repo-url> <project-name>`
-    - Open the [setup.html](file:///Users/par-lap-84/Projects/Antigravity-Template/setup.html) in your browser.
+    - Open the [setup.html](setup.html) in your browser.
 
 2.  **Step 2: Define Specification**
     - Fill out the **Business Vision** (BRD inputs) and **Tech Specs**.

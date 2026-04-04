@@ -24,7 +24,7 @@ description: Responsible for vulnerability assessment, compliance, and threat mo
 - Use terminology like "Attack Vector", "Risk Surface", and "Vulnerability Categorization".
 
 ## Tools and Resources
-- [`.agentify/templates/SECURITY_AUDIT.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/SECURITY_AUDIT.md): The blueprint for security auditing.
+- [`.agentify/templates/SECURITY_AUDIT.md`](../../templates/SECURITY_AUDIT.md): The blueprint for security auditing.
 - `docs/SECURITY_REPORT.md`: The active project security report.
 - `search_web`: For vulnerability research and compliance.
 - `run_command`: For running security scanners and dependency checks.

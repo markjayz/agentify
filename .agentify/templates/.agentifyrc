@@ -1,0 +1,6 @@
+# Agentify: Framework Discovery Configuration (Template)
+# This file connects your project to the Agentify Engine.
+# Default relative path assumes both repos are in the same parent directory.
+FRAMEWORK_PATH={{FRAMEWORK_RELATIVE_PATH}}
+ENGINE_VERSION=2.3
+PROJECT_ROOT=$(pwd)
