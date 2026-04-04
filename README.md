@@ -1,59 +1,53 @@
-# 🍹 Agentify: The AI-First Multi-Agent Framework
+# 🍹 Agentify: The AI-First Proactive Framework (Agnostic v2.3)
 
-**Agentify** is a professional-grade, zero-configuration development framework designed for the AI era. It transforms your business requirements into production-ready software by simulating a high-end engineering team—**Lead Tech**, **Fullstack Developer**, **QA Tester**, and **Security Auditor**—all working in a strictly governed **1-2-3 lifecycle**.
+**Agentify** is a professional-grade, multi-repo engineering engine. It transforms business requirements into production-ready software by simulating a high-end engineering team—**Lead Tech**, **Fullstack Developer**, **QA Tester**, and **Security Auditor**—all working in a proactive **1-2-3-Commit** lifecycle.
 
 ---
 
-## 🚀 The Vision: Engineering, Not Just Coding
-Unlike simple AI templates, **Agentify** doesn't just generate snippets of code. It enforces **Engineering Governance**:
-- **Design-First**: Integrates with **Google Stitch** for high-fidelity UI generation before implementation.
-- **TDD-Mandatory**: No feature is built without its corresponding test suite.
-- **Security-First**: Every code unit passes an **OWASP Top 10** audit before certification.
-- **Scale-Aware**: Automatically switches architecture patterns from **Simple (MVP)** to **Enterprise (Microservices)**.
+## 🚀 The Vision: Engineering Autonomy (v2.3)
+**Agentify v2.3** is designed for **Seamless Vibe Coding**. It doesn't wait for your permission at every step—it drives the project towards certification through:
+- **🧲 Seamless Discovery**: The engine automatically "Finds its own Brain" using the **`.agentifyrc`** file in your project root.
+- **🔍 Project Agnostic Context**: Automatically discovers target projects via the `project.agentify.json` identity file.
+- **Split-Repo Architecture**: Keeps the Framework (Engine) separate from the Project (Build).
+- **Git-First Progress**: Every lifecycle milestone is automatically committed to your project's repository.
+
+---
+
+## 🛠️ Prerequisites
+1.  **Framework Repo**: This directory (`agentify-engine`).
+2.  **Project Repo**: Your target application directory with an `.agentifyrc` link.
+3.  **Engine (Antigravity)**: The AI agent with cross-directory access.
+
+---
+
+## 🏁 The Definitive Step-by-Step Guide
+
+### 1. Bootstrap (Once per Project)
+> **"Agentify, boot a new project in [PATH] and initialize Git."**
+The agent will create the directory, initialize a Git repo, and inject the `.agentifyrc` link and `project.agentify.json` identity.
+
+### 2. Vibe Coding (The 1-2-3-Commit Sprint)
+Once you are in your project directory, simply say:
+> **"Agentify, vibe! Design, implement, and certify [FEATURE]. Commit after every phase."**
+
+The agent will:
+1.  **Read `.agentifyrc`** to load the framework laws.
+2.  **Read `project.agentify.json`** to sync project context.
+3.  **Perform Atomic Commits** at every milestone (Planning, Implementation, Certification).
 
 ---
 
 ## 👥 Meet Your AI Team
-Your project is governed by specialized agents, each with their own [**Skills**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/.agents/skills/):
 - **🛡️ Lead Tech**: Guarding DRY/SOLID principles and reviewing architecture.
 - **💻 Fullstack Dev**: Writing TDD tests and implementing the logic.
 - **🧪 QA Tester**: Performing E2E and UI consistency reviews.
 - **🔒 Security Auditor**: Proactively hunting for vulnerabilities.
-- **📈 Product Owner**: Managing requirements and project value.
-
----
-
-## 🏁 Quick Start (Foolproof 1-2-3)
-
-### 1. The Bootstrap (Phase 0)
-1. **Create the Docs**: Create a folder named `docs/` in the root.
-2. **Launch Setup UI**: Open [**.agentify/setup.html**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/setup.html) in your browser.
-3. **Command the Agent**: Define your vision, scale, and tech stack in the UI, then paste the generated **Architectural Order** into this chat.
-
-### 2. The Feature Sprint (The Workflow)
-To build a new feature, use the **Master Prompt**:
-> **"Agentify, I want to build [FEATURE NAME]. Use the 1-2-3 lifecycle to design, implement, and certify."**
-
-### 3. The Dashboard (Monitoring)
-Track your project's health and feature progress in the real-time [**docs/PROGRESS.md**](file:///Users/par-lap-84/Projects/Antigravity-Template/docs/PROGRESS.md).
-
----
-
-## 🏗️ Directory Structure
-Agentify maintains an ultra-clean project root for your application:
-- **`.agentify/`**: The Framework Engine (Hidden). **Do not touch unless you are an architect.**
-- **`src/`**: Your application logic (Created during bootstrap).
-- **`tests/`**: Your TDD suite (Created during bootstrap).
-- **`docs/`**: Your Business & Technical "Source of Truth" (Created by You).
-- **`README.md`**: This guide.
 
 ---
 
 ## ⚖️ Governance & Principles
-All development is strictly bound by the [**Agentify Governance Laws**](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md):
-- **DRY** (Don't Repeat Yourself)
-- **SOLID** (Clean Architecture)
-- **TDD** (Test-Driven Development)
-- **OWASP** (Security Compliance)
+All development is strictly bound by the [**Agentify Governance Laws**](./GOVERNANCE.md):
+- **DRY** / **SOLID** / **TDD** / **OWASP**
+- **Git-First Enforcement**: Mandatory atomic commits per phase.
 
-**Ready to start? Open the [Setup UI](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/setup.html) and go live!** 🍹
+**Ready to start? Boot your first project repo and go live!** 🍹

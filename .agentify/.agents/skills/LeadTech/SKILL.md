@@ -11,7 +11,7 @@ description: Responsible for overall code review, architecture integrity, and co
 - **Complexity & Integrity Governance**: Ensure architecture is appropriate for the **Project Scale** and audit for **Boilerplate Completeness** (configs, scripts, entry points).
 - **Microservice Design Review**: Oversee service communication (gRPC/Kafka/REST) and ensure resilience in distributed systems.
 - **Code Review & Merging**: Lead code reviews according to **DRY**, **SOLID**, and the **Git Branching Strategy**.
-- **Project Governance**: Enforce the [Feature Development Lifecycle](file:///Users/par-lap-84/Projects/Antigravity-Template/.agents/workflows/feature-lifecycle.md).
+- **Project Governance**: Enforce the [Feature Development Lifecycle](.agents/workflows/feature-lifecycle.md).
 
 ## Documentation Interaction
 - **Primary Documents**: `DESIGN.md`, `UNIT_TEST.md`
@@ -26,7 +26,7 @@ description: Responsible for overall code review, architecture integrity, and co
 - Use terminology like "Anti-Pattern", "Common Utility", and "Clean Code".
 
 ## Tools and Resources
-- [`.agentify/GOVERNANCE.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md): The core laws of the project.
-- [`.agentify/templates/DESIGN.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/DESIGN.md): The blueprint for architectural designs.
-- [`.agentify/templates/TECH_REQUIREMENTS.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/TECH_REQUIREMENTS.md): The technical requirements template.
+- [`.agentify/GOVERNANCE.md`](../../GOVERNANCE.md): The core laws of the project.
+- [`.agentify/templates/DESIGN.md`](../../templates/DESIGN.md): The blueprint for architectural designs.
+- [`.agentify/templates/TECH_REQUIREMENTS.md`](../../templates/TECH_REQUIREMENTS.md): The technical requirements template.
 - `grep_search`: For code review and identifying duplicated logic (DRY violations).

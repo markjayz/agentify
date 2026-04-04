@@ -27,6 +27,6 @@ description: Responsible for implementation, system architecture, and unit testi
 - Use terminology like "Unit Test Case", "Mocking", and "Integration Flow".
 
 ## Tools and Resources
-- [`.agentify/GOVERNANCE.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md): Mandatory adherence to engineering principles.
+- [`.agentify/GOVERNANCE.md`](../../GOVERNANCE.md): Mandatory adherence to engineering principles.
 - `.agentify/templates/UNIT_TEST.md`: The base for testing strategies.
 - `run_command`: For running test suites and coverage analysis tools.

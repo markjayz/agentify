@@ -12,26 +12,27 @@ To maintain a high standard of code, we adhere to the following principles:
 - **Design-First (Stitch)**: For all UI-visible features, a high-fidelity design must be generated or updated using **Stitch (by Google)** before implementation.
 - **Git Branching Strategy**: Use professional prefixes (`feature/`, `bugfix/`) and mandatory Pull Request reviews for any merge into protected branches.
 
-## 2. Feature Development Lifecycle (1-2-3)
-Every new feature or bug fix must follow this strict 4-phase lifecycle:
+## 2. Feature Development Lifecycle (1-2-3-Commit)
+Every new feature must follow this proactive lifecycle:
 
 1.  **Phase 1: Planning & Design (Lead Tech)**
-    - Review the Business Requirements.
     - Draft the technical approach in `docs/DESIGN.md`.
-    - Enforce DRY and SOLID principles in the design.
+    - **Commit**: `git add . && git commit -m "docs(design): [FEATURE] planning complete"`
 2.  **Phase 2: Implementation (Fullstack Dev)**
-    - Develop the feature according to the approved design.
-    - Write unit tests following TDD principles.
-    - Update `docs/UNIT_TEST.md` with results and coverage.
-3.  **Phase 3: Certification (QA & Security)**
-    - Perform automated regression and edge-case testing.
-    - Conduct a security audit against the OWASP Top 10.
-    - Update `docs/SECURITY_TEST.md` with findings and remediation.
-4.  **Phase 4: Final Approval (Product Owner)**
-    - Review all certifications and test reports.
-    - Give the final sign-off for deployment.
+    - Develop logic and TDD tests.
+    - **Commit**: `git add . && git commit -m "feat([FEATURE]): implementation pass"`
+3.  **Phase 3: Verification & Certification (QA & Security)**
+    - Automated tests and Security audit.
+    - **Commit**: `git add . && git commit -m "cert([FEATURE]): verification complete"`
+
+---
+
+## 3. Multi-Repo Segregation
+- **Framework Root**: Contains `.agentify` and `.agents`. Never commit business logic here.
+- **Project Root**: Contains `src`, `docs`, and `tests`. This is the build repo.
+- **Cross-Directory access**: The Agent is permitted to toggle between directories but must maintain strict boundary isolation.
 
 ## 3. Communication & Documentation
-- **Consistency**: Use the templates in [`.agentify/templates/`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/templates/) for all project documents.
+- **Consistency**: Use the templates in [`.agentify/templates/`](.agentify/templates/) for all project documents.
 - **Transparency**: Every decision and technical detail must be documented in the corresponding markdown file.
 - **Handover**: Use the specified agent prompts to transition between phases (e.g., "Ready for Lead Tech review").

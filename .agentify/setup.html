@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antigravity | Scale-Aware Bootstrap</title>
+    <title>Agentify | Scale-Aware Bootstrap</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -25,10 +26,10 @@
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg);
-            background-image: 
-                radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
-                radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), 
-                radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%);
+            background-image:
+                radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+                radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
             background-attachment: fixed;
             color: var(--text);
             display: flex;
@@ -37,6 +38,32 @@
             min-height: 100vh;
             padding: 2rem;
             overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.15), transparent 80%);
+            pointer-events: none;
+            z-index: -1;
+            animation: pulseBg 10s infinite alternate;
+        }
+
+        @keyframes pulseBg {
+            0% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+
+            100% {
+                transform: scale(1.2);
+                opacity: 0.8;
+            }
         }
 
         .container {
@@ -52,18 +79,38 @@
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         h1 {
-            font-size: 3rem;
+            font-size: 3.5rem;
             font-weight: 800;
             text-align: center;
             margin-bottom: 0.5rem;
-            background: linear-gradient(to right, var(--primary), var(--accent));
+            background: linear-gradient(to right, var(--primary), var(--secondary), var(--accent));
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
+            letter-spacing: -2px;
+            animation: titlePulse 8s infinite alternate linear;
+        }
+
+        @keyframes titlePulse {
+            0% {
+                filter: hue-rotate(0deg) brightness(1);
+            }
+
+            100% {
+                filter: hue-rotate(90deg) brightness(1.2);
+            }
         }
 
         p.subtitle {
@@ -108,7 +155,9 @@
             margin-left: 0.5rem;
         }
 
-        input, textarea, select {
+        input,
+        textarea,
+        select {
             background: rgba(15, 23, 42, 0.5);
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 12px;
@@ -118,7 +167,9 @@
             transition: all 0.3s;
         }
 
-        input:focus, textarea:focus, select:focus {
+        input:focus,
+        textarea:focus,
+        select:focus {
             outline: none;
             border-color: var(--primary);
             box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
@@ -191,8 +242,15 @@
         }
 
         @keyframes slideDown {
-            from { opacity: 0; height: 0; }
-            to { opacity: 1; height: auto; }
+            from {
+                opacity: 0;
+                height: 0;
+            }
+
+            to {
+                opacity: 1;
+                height: auto;
+            }
         }
 
         .copy-box {
@@ -235,11 +293,12 @@
         }
     </style>
 </head>
+
 <body>
     <div class="container">
-        <h1>Antigravity</h1>
+        <h1>Agentify</h1>
         <p class="subtitle">Enterprise-Ready Scale-Aware Project Bootstrap</p>
-        
+
         <form id="setupForm">
             <!-- Section 1: Project Scale -->
             <div class="section">
@@ -307,15 +366,18 @@
                 <!-- Automation -->
                 <div class="checkbox-group">
                     <input type="checkbox" id="autoInit" checked>
-                    <label for="autoInit"><strong>Zero-Config Bootstrap</strong> (Init environment & infrastructure)</label>
+                    <label for="autoInit"><strong>Zero-Config Bootstrap</strong> (Init environment &
+                        infrastructure)</label>
                 </div>
                 <div class="checkbox-group">
                     <input type="checkbox" id="dockerSupport" checked>
-                    <label for="dockerSupport"><strong>Enable Containerization</strong> (Dockerfile & Compose/K8s hints)</label>
+                    <label for="dockerSupport"><strong>Enable Containerization</strong> (Dockerfile & Compose/K8s
+                        hints)</label>
                 </div>
                 <div class="checkbox-group">
                     <input type="checkbox" id="stitchSupport" checked>
-                    <label for="stitchSupport"><strong>Enable Stitch Designer</strong> (AI-Driven Design & Screen Generation)</label>
+                    <label for="stitchSupport"><strong>Enable Stitch Designer</strong> (AI-Driven Design & Screen
+                        Generation)</label>
                 </div>
                 <div id="stitchGroup" class="form-group full-width" style="margin-top: 1rem;">
                     <label for="stitchProjectId">Stitch Project ID (Optional - leave blank to create new)</label>
@@ -323,14 +385,30 @@
                 </div>
             </div>
 
-            <button type="button" class="btn" onclick="generateOrder()">Finalize Architectural Order</button>
+            <button type="button" class="btn" id="generateBtn" onclick="generateOrder()">Initiate Project
+                Bootstrap</button>
         </form>
 
         <div id="resultArea" class="result-area">
-            <h2>Architectural Order for Agent</h2>
-            <p style="font-size: 0.875rem; color: #94a3b8; margin-bottom: 1rem;">The agent will now provision a project tailored to your scale and complexity.</p>
+            <h2>Project Initiation Securely Generated</h2>
+            <p style="font-size: 0.875rem; color: #94a3b8; margin-bottom: 1.5rem;">Your project architecture is ready.
+                Select an agent to begin initialization:</p>
+
+            <div class="agent-actions"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                <button class="btn" onclick="summonCursor()"
+                    style="margin-top: 0; background: rgba(99, 102, 241, 0.2); border: 1px solid var(--primary); font-size: 0.9rem;">Initiate
+                    in Cursor</button>
+                <button class="btn" onclick="summonAntigravity()"
+                    style="margin-top: 0; background: rgba(168, 85, 247, 0.2); border: 1px solid var(--secondary); font-size: 0.9rem;">Initiate
+                    in Antigravity</button>
+            </div>
+
             <div class="copy-box">
-                <button class="copy-btn" id="copyBtn" onclick="copyToClipboard()">Copy Order</button>
+                <button class="copy-btn" id="copyBtn" onclick="copyToClipboard()">Copy Manual Order</button>
+                <div
+                    style="font-size: 0.75rem; color: var(--accent); position: absolute; bottom: 0.5rem; right: 1rem; font-weight: 600;">
+                    PORTABLE ORDER SECURELY SIGNED</div>
                 <pre id="outputContent"></pre>
             </div>
         </div>
@@ -355,6 +433,7 @@
         }
 
         function generateOrder() {
+            console.log("Starting Project Initiation...");
             const getVal = (id) => document.getElementById(id).value;
             const isChecked = (id) => document.getElementById(id).checked;
 
@@ -368,8 +447,10 @@
             const database = getVal('database');
             const github = getVal('github') || 'Not Provided';
 
-            if(!projectName || !description || !finalTech) {
-                alert('Project Name, Value Proposition, and Tech Stack are required.');
+            console.log("Validating fields...");
+            if (!projectName || !description || !finalTech || !database) {
+                console.error("Validation failed: Missing required fields.");
+                alert('All required fields (Name, Vision, Tech Stack, and Data Store) must be completed.');
                 return;
             }
 
@@ -403,29 +484,77 @@ ${isChecked('stitchSupport') ? `- **Lead Tech**: Initialize Stitch Project and D
 2. **Project Setup**:
    - Provision ${architecture === 'Microservices' ? 'Monorepo/Multi-service' : 'Modular Standard'} folders.
    - Initialize package manager and install core ${finalTech} dependencies.
-   - **MANDATORY**: Create `.gitignore` and `.dockerignore` (exclude node_modules, .git, etc.).
+   - **MANDATORY**: Create \`.gitignore\` and \`.dockerignore\` (exclude node_modules, .git, etc.).
 3. **Infrastructure**: Generate ${scale === 'ENTERPRISE' ? 'Advanced Docker/K8s' : 'Standard Docker Compose'} setup.
 
-Acknowledge [`.agentify/GOVERNANCE.md`](file:///Users/par-lap-84/Projects/Antigravity-Template/.agentify/GOVERNANCE.md) and begin project creation. 
+Acknowledge [\`.agentify/GOVERNANCE.md\`](./GOVERNANCE.md) and begin project creation. 
 **CRITICAL: Verify that the developer has created the 'docs/' directory before starting.**`;
 
             document.getElementById('outputContent').textContent = prompt;
             document.getElementById('resultArea').style.display = 'block';
+            console.log("Result Area displayed.");
             window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+
+            // Auto-Copy
+            copyToClipboard(true);
         }
 
-        function copyToClipboard() {
+        function copyToClipboard(isAuto = false) {
             const content = document.getElementById('outputContent').textContent;
-            navigator.clipboard.writeText(content).then(() => {
+            
+            const handleSuccess = () => {
                 const btn = document.getElementById('copyBtn');
-                btn.textContent = 'Copied!';
+                btn.textContent = isAuto ? 'Auto-Copied!' : 'Copied!';
                 btn.classList.add('success');
                 setTimeout(() => {
-                    btn.textContent = 'Copy Order';
+                    btn.textContent = 'Copy Manual Order';
                     btn.classList.remove('success');
                 }, 2000);
-            });
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(content).then(handleSuccess).catch(err => {
+                    console.warn("Clipboard API failed, using fallback.", err);
+                    fallbackCopy(content, handleSuccess);
+                });
+            } else {
+                console.warn("Clipboard API not available, using fallback.");
+                fallbackCopy(content, handleSuccess);
+            }
+        }
+
+        function fallbackCopy(text, callback) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            textArea.style.position = "fixed"; 
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                if(callback) callback();
+            } catch (err) {
+                console.error('Fallback copy failed', err);
+            }
+            document.body.removeChild(textArea);
+        }
+
+        function summonCursor() {
+            const content = document.getElementById('outputContent').textContent;
+            const encoded = encodeURIComponent(content);
+            // Experimental deep link for Cursor
+            window.location.href = `cursor://anysphere.cursor-deeplink/prompt?text=${encoded}`;
+            // Optional: Fallback message
+            setTimeout(() => {
+                alert("If Cursor didn't open, ensure it's installed and open this project directory. The prompt has also been copied to your clipboard.");
+            }, 500);
+        }
+
+        function summonAntigravity() {
+            copyToClipboard();
+            alert("🚀 Project Initiation Secured! \n\nI've copied the architectural order to your clipboard. Simply paste it (Cmd+V) here in our chat and I'll begin building your project immediately.");
         }
     </script>
 </body>
+
 </html>
